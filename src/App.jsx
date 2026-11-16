@@ -11,6 +11,7 @@ import Login from './pages/Login';
 import Pembelian from './pages/Pembelian';
 import Profil from './pages/Profil';
 import Pengaturan from './pages/Pengaturan';
+import Sales from './pages/Sales';
 
 // Mock Pages
 const PlaceholderPage = ({ title }) => (
@@ -44,7 +45,7 @@ function App() {
             <Route path="/transaksi" element={<BarangMasukKeluar />} />
             <Route path="/laporan" element={<LaporanTransaksi />} />
             
-            <Route path="/sales" element={<PlaceholderPage title="Modul Penjualan" />} />
+            <Route path="/sales" element={<Sales />} />
             <Route path="/purchases" element={<Pembelian />} />
             <Route path="/integrations" element={<PlaceholderPage title="Modul Integrasi API" />} />
             <Route path="/reports" element={<LaporanTransaksi />} />
