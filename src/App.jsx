@@ -47,7 +47,6 @@ function App() {
             
             <Route path="/sales" element={<Sales />} />
             <Route path="/purchases" element={<Pembelian />} />
-            <Route path="/integrations" element={<PlaceholderPage title="Modul Integrasi API" />} />
             <Route path="/reports" element={<LaporanTransaksi />} />
             <Route path="/documents" element={<PlaceholderPage title="Arsip Dokumen" />} />
             <Route path="/profile" element={<Profil />} />

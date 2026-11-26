@@ -4,7 +4,6 @@ import {
   Package,
   ShoppingCart,
   Bag,
-  Plug,
   ChartBar,
   FileText,
   CaretRight,
@@ -48,12 +47,6 @@ const Sidebar = ({ onLogout }) => {
             <span>Pembelian</span>
           </div>
           <CaretRight size={14} />
-        </NavLink>
-        <NavLink to="/integrations" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-          <div className="nav-link-content">
-            <Plug size={20} />
-            <span>Integrasi</span>
-          </div>
         </NavLink>
         <NavLink to="/reports" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
           <div className="nav-link-content">
